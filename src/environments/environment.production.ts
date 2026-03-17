@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://api-taska.up.railway.app'
+  apiUrl: import.meta.env["NG_APP_API_URL"]
 }
